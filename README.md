@@ -27,7 +27,7 @@ I like bringing a creative touch to logical problems and turning ideas into some
 
 ## 🌷 Beyond The Code - A Glimpse Into Me
 
-* 🧁 I find joy in baking, knitting & gardening during my **leisure time**.
+* 🧁 I find joy in baking, knitting & gardening during my downtime.
 * 🌱 Always learning something new.
 * 🪻 Weird enough to be interesting, responsible enough to be trusted.
 * 🍵 Proudly a tea person.
