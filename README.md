@@ -1,10 +1,6 @@
 # Hey there 👋 I'm Bansari
 
-🎓 Diploma IT Engineering Student passionate about technology, creativity & building useful things.
-💻 I enjoy exploring **Web Development, Java, Python, SQL & AI** while constantly learning new technologies.
-🌱 Currently focused on improving my programming skills and turning ideas into real-world projects.
-🦋 I believe the best projects combine **logic, creativity and a little personality.**
-
+I’m a Diploma IT Engineering student with a growing passion for technology, creativity, and building things that are both useful and meaningful. I enjoy exploring web development, Java, Python, SQL, and AI while continuously expanding my skills through hands-on projects. I like bringing a creative touch to logical problems and turning ideas into something real. Always curious, always learning, and occasionally making things a little more interesting than they need to be.
 ---
 
 ## 🧰 What I Work With
